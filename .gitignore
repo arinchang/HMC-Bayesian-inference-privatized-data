@@ -1,0 +1,26 @@
+# Raw simulation output and checkpoints (regenerate by rerunning)
+*.rdata
+*.RData
+*.rds
+results_analytic_gaussian/
+results_replace_one/
+results_unknown_variance_two_moments*/*.rdata
+
+# SLURM artifacts
+job_outputs/
+slurm_scripts_*/
+*.slurmjob
+
+# Generated plots (reference copies live in figures/)
+plots/
+
+# Compiled Stan executables
+gaussian_mean_unknown_variance_two_moments_centered
+gaussian_mean_unknown_variance_two_moments_noncentered
+linreg_private_hierarch
+linreg_private_hierarch_noncentered
+logreg_objective_perturb_full_intercept_betaX_moments
+logreg_objective_perturb_full_intercept_betaX_privateMomK9010_noncentered
+
+__pycache__/
+.Rhistory
