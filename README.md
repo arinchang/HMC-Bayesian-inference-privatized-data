@@ -1,4 +1,4 @@
-# Data-augmentation MCMC for differentially private Bayesian inference
+# HMC for Bayesian inference from privatized data 
 
 Code to reproduce the ESS/sec comparisons of Gibbs (data augmentation) and
 Stan HMC samplers, centered and non-centered, on three differentially private
