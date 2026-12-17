@@ -1,0 +1,16 @@
+name: hmc-private-data
+channels:
+  - conda-forge
+dependencies:
+  - r-base=4.4
+  - r-coda
+  - r-foreach
+  - r-doparallel
+  - r-posterior
+  - r-cmdstanr=0.9
+  - cmdstan=2.40
+  - python=3.12
+  - numpy
+  - pandas
+  - matplotlib
+

@@ -1,0 +1,8 @@
+method,epsilon,n,ratio,reps,chains,iterations,warmup,gaussian_sd,theta_ess,sigma2_ess,runtime_sec,theta_ess_per_sec,sigma2_ess_per_sec,theta_coverage,sigma2_coverage,x_acceptance,divergences,treedepth_hits,rhat_theta,rhat_sigma2,notes
+Gibbs centered,0.1,100,0.1,3,1,1200,300,0.548018,6.1156,26.3149,1.2550,4.8720,20.9735,0.6667,1.0000,0.9957,,,,,exploratory small-replicate run
+Gibbs centered,1,100,0.1,3,1,1200,300,0.0712345,29.3678,36.8282,1.2053,24.3691,30.5588,1.0000,0.6667,0.9903,,,,,exploratory small-replicate run
+Gibbs centered,10,100,0.1,3,1,1200,300,0.01018,247.3084,107.1521,1.1893,208.6263,90.3624,1.0000,0.6667,0.9214,,,,,exploratory small-replicate run
+Gibbs non-centered,1,100,0.1,3,1,1200,300,0.0712345,560.3108,482.1607,1.2050,465.2177,400.3624,1.0000,0.6667,0.9905,,,,,5 MH updates for theta and log sigma2 per sweep
+Stan centered,1,100,0.1,1,2,600,300,0.0712345,10.2488,34.0062,0.9870,10.3838,34.4541,1.0000,1.0000,,0,0,1.1885,1.1023,low E-BFMI warning in both chains
+Stan non-centered,1,100,0.1,1,2,600,300,0.0712345,324.7985,662.4515,0.3430,946.9343,1931.3455,1.0000,1.0000,,0,0,1.0010,0.9986,no divergences or treedepth hits
+
